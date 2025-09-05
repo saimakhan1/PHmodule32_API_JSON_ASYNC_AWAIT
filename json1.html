@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jSon 32.3</title>
+
+    <style>
+      #postContainer2 {
+        max-width: 1160px;
+        margin: 50px auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 20px;
+        row-gap: 30px;
+      }
+      .postClass {
+        border: 2px solid grey;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 1px 1px 1px 1px gray;
+        height: 100%;
+      }
+      .postClass p {
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Hello JSON</h2>
+
+    <ol id="post-container"></ol>
+
+    <div id="postContainer2"></div>
+
+    <button onclick="loadData()">Load Data</button>
+    <button onclick="loadPost()">Load Posts</button>
+    <button onclick="postCard()">Load Post Cards</button>
+    <!--  <h1>All Posts</h1> -->
+    <script src="./m32_3.js"></script>
+    <script src="./posts.js"></script>
+    <script src="./postCard.js"></script>
+  </body>
+</html>
